@@ -14,7 +14,7 @@ final class ReportsController extends Controller
         $this->render('reports/index', [
             'title' => 'Reports',
             'period' => $period,
-            'data' => (new ReportModel())->data($period),
+            'reportData' => (new ReportModel())->data($period),
         ]);
     }
 }
