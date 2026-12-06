@@ -1,0 +1,1 @@
+<section class="panel error-panel"><div class="error-code">404</div><h1>Page not found</h1><p>The page you’re looking for doesn’t exist.</p><a class="btn btn-primary" href="<?= e(url('')) ?>">Return to dashboard</a></section>
